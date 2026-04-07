@@ -51,6 +51,7 @@ def get_text_chunks(text):
     #chunks = [chunks.strip() for chunk in chunks if chunks and chunks.strip()]
     return chunks
 
+#This is a comment
 
 
 def get_vector_store(text_chunks):
@@ -67,7 +68,7 @@ def get_vector_store(text_chunks):
 
    
 def get_conversational_chain(vector_store):
-    llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0.3)
+    llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0.3) #palm2
     
     # 1. Define the prompt to re-write the question with history
     rephrase_prompt = ChatPromptTemplate.from_messages([
